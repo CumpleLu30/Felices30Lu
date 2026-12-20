@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta para Lu</title>
+<meta name="claude:search" content="Una carta de cumpleaños digital de estilo editorial: papel crema, un sobre dibujado a mano con un corazón rojo que se toca para abrir, y una carta en caligrafía con dibujos de línea hechos a mano (tarta sobre pie con un 30 rojo, lazos, copas, botella, candelabro y destellos).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Arimo:wght@400;700&family=Bowlby+One&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: crema y rojo oscuro. Fuera: sobre dibujado a mano. Dentro: texto en caligrafía Allura y dibujos de línea negra con toques de rojo. */
+:root{--bg:#e6e3dc;--card:#ece6d2;--paper:#f5f1e7;--red:#8e1b1f;--red2:#a3262a;--rose:#b23a3a;--ink:#1d1a17;--soft:#6b625a;
+--script:'Allura','Snell Roundhand','Segoe Script',cursive;--sans:'Arimo','Helvetica Neue',Arial,sans-serif;--hand:'Gaegu','Segoe Print',cursive;color-scheme:light;
+--grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background-color:var(--bg);background-image:var(--grain);color:var(--ink);font-family:var(--sans);-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <style>symbol *{vector-effect:non-scaling-stroke}</style>
+  <defs>
+    <filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="5"/></filter>
+    <filter id="hand" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="9" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="2.6"/></filter>
+    <filter id="crayon" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="2" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="7" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="5" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3 2.45" result="mask"/>
+      <feComposite in="d" in2="mask" operator="in"/>
+    </filter>
+    <radialGradient id="dball" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#fdeeea"/><stop offset=".55" stop-color="#e6d4e2"/><stop offset="1" stop-color="#aebfdc"/></radialGradient>
+    <symbol id="heart" viewBox="0 0 100 90"><path d="M50 86C14 58 4 36 12 20C20 4 42 6 50 24C58 6 80 4 88 20C96 36 86 58 50 86Z"/></symbol>
+
+    <symbol id="sparkle" viewBox="-16 -16 32 32"><path d="M0 -14C2 -5 5 -2 14 0C5 2 2 5 0 14C-2 5 -5 2 -14 0C-5 -2 -2 -5 0 -14Z" fill="#f3d27a"/></symbol>
+    <symbol id="lheart" viewBox="0 0 24 24"><path d="M12 21C5 15 2 11 4 7C6 3 11 4 12 8C13 4 18 3 20 7C22 11 19 15 12 21Z" fill="#f2a9a5"/><path d="M8 8C7 9 7 10 8 11"/></symbol>
+    <symbol id="bow" viewBox="0 0 120 100">
+      <path d="M58 40C44 14 10 8 8 32C6 56 40 60 58 44"/><path d="M50 38C38 24 22 22 20 32"/>
+      <path d="M62 40C76 14 110 8 112 32C114 56 80 60 62 44"/><path d="M70 38C82 24 98 22 100 32"/>
+      <path d="M54 36C54 31 66 31 66 36L67 48C67 53 53 53 53 48Z" fill="#f5f1e7"/>
+      <path d="M55 52C52 66 46 80 36 94M36 94L46 92M36 94L38 84"/><path d="M65 52C68 66 76 80 86 94M86 94L76 92M86 94L84 84"/>
+    </symbol>
+    <symbol id="coupe" viewBox="0 0 60 100">
+      <path d="M6 8C6 34 18 48 30 48C42 48 54 34 54 8" fill="#f5f1e7"/><ellipse cx="30" cy="8" rx="24" ry="5" fill="#f5f1e7"/>
+      <path d="M8 13C10 34 20 45 30 45C40 45 50 34 52 13C40 19 20 19 8 13Z" fill="#f2dc9a" stroke="none"/>
+      <path d="M16 13C15 28 20 40 26 46M24 14C23 30 25 42 28 47M36 14C37 30 35 42 32 47M44 13C45 28 40 40 34 46"/>
+      <path d="M30 48L30 86"/><path d="M14 93C20 85 40 85 46 93C40 98 20 98 14 93Z" fill="#f5f1e7"/>
+    </symbol>
+    <symbol id="discoball" viewBox="0 0 100 130">
+      <path d="M50 0L50 20"/>
+      <circle cx="50" cy="68" r="46" fill="url(#dball)"/>
+      <path d="M50 22L50 114"/><ellipse cx="50" cy="68" rx="20" ry="46"/><ellipse cx="50" cy="68" rx="36" ry="46"/>
+      <path d="M22 40C38 45 62 45 78 40M9 56C30 63 70 63 91 56M5 72C30 81 70 81 95 72M12 88C34 98 66 98 88 88M28 104C42 109 58 109 72 104"/>
+    </symbol>
+    <symbol id="hat" viewBox="0 -14 104 130">
+      <path d="M8 102L52 10L96 102C72 112 32 112 8 102Z" fill="#a3262a" stroke="#8e1b1f"/>
+      <circle cx="30" cy="86" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="44" cy="70" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="58" cy="84" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="70" cy="96" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="40" cy="98" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="54" cy="60" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="66" cy="72" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="50" cy="44" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="60" cy="32" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="46" cy="28" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="76" cy="84" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="36" cy="80" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="62" cy="54" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="52" cy="74" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="28" cy="98" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="84" cy="96" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="56" cy="96" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="48" cy="52" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="58" cy="20" r="2.6" fill="#e9a1a1" stroke="none"/><circle cx="68" cy="62" r="2.6" fill="#e9a1a1" stroke="none"/>
+      <path d="M52 -10L57 2L70 3L60 11L63 24L52 17L41 24L44 11L34 3L47 2Z" fill="#a3262a" stroke="#8e1b1f"/>
+      <circle cx="52" cy="4" r="2" fill="#e9a1a1" stroke="none"/><circle cx="45" cy="8" r="1.6" fill="#e9a1a1" stroke="none"/><circle cx="60" cy="9" r="1.6" fill="#e9a1a1" stroke="none"/>
+    </symbol>
+    <symbol id="slice" viewBox="0 -8 100 78">
+      <path d="M6 28L90 10L94 46L10 58Z" fill="#f9e0dc"/>
+      <path d="M8 40L92 27L93 36L9 49Z" fill="#1d1a17"/>
+      <path d="M6 28C2 32 6 36 3 40C1 44 7 47 10 58"/>
+      <circle cx="58" cy="9" r="7" fill="#b3382d"/><path d="M58 2C60 -4 68 -6 74 -2"/>
+      <path d="M26 33l1 1M44 30l1 1M66 27l1 1"/>
+    </symbol>
+    <symbol id="cake" viewBox="0 0 200 200">
+      <path d="M66 192C74 182 126 182 134 192C126 199 74 199 66 192Z" fill="#f5f1e7"/>
+      <path d="M94 158L106 158L106 184L94 184Z" fill="#f5f1e7"/>
+      <path d="M30 150C60 164 140 164 170 150C140 144 60 144 30 150Z" fill="#f5f1e7"/><path d="M34 152C62 172 138 172 166 152"/>
+      <path d="M42 112L42 146C70 158 130 158 158 146L158 112Z" fill="#f9e0dc"/><path d="M43 128C70 140 130 140 157 128"/>
+      <path d="M42 112q6 12 13 0q6 12 13 0q6 12 13 0q6 12 13 0q6 12 13 0q6 12 13 0q6 12 13 0q6 12 13 0q6 12 13 0" fill="#fff3ef"/>
+      <path d="M58 76L58 110C80 120 120 120 142 110L142 76Z" fill="#f9e0dc"/>
+      <path d="M58 76C80 68 120 68 142 76C120 84 80 84 58 76Z" fill="#fff3ef"/>
+      <path d="M58 76q5 11 10.500 0q5 11 10.500 0q5 11 10.500 0q5 11 10.500 0q5 11 10.500 0q5 11 10.500 0q5 11 10.500 0q5 11 10.500 0" fill="#fff3ef"/>
+      <path d="M86 74L86 44L92 44L92 74Z" fill="#f5f1e7"/><path d="M108 72L108 46L114 46L114 72Z" fill="#f5f1e7"/>
+      <path d="M58 98C80 108 120 108 142 98" stroke="#b23a3a"/>
+      <use href="#bow" x="78" y="90" width="44" height="37" style="stroke:#b23a3a"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main class="page">
+
+<style>
+.page{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 16px 70px;position:relative;overflow-x:hidden}
+.stage{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;gap:20px;transition:opacity .5s,transform .5s}
+.stage.gone{opacity:0;transform:translateY(-26px) scale(.97);pointer-events:none}
+.stage[hidden]{display:none}
+.env-btn{all:unset;cursor:pointer;display:block;width:100%;animation:bob 3.4s ease-in-out infinite}
+.env-btn:focus-visible{outline:3px solid var(--red);outline-offset:8px}
+.env-btn.open{animation:none}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-7px) rotate(.6deg)}}
+.mail{position:relative;display:block;width:100%;aspect-ratio:3/2;background-color:var(--card);background-image:var(--grain);box-shadow:0 22px 30px -16px #0008,0 0 0 1px #0000000d;font-size:clamp(12px,3.5vw,16px)}
+.lines{position:absolute;inset:0;width:100%;height:100%}
+.lines path{fill:none;stroke:var(--red2);stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.t1,.t2{position:absolute;left:0;right:0;text-align:center;font-family:var(--hand);font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--red);line-height:1.5}
+.t1{top:14%}
+.t2{top:78%;font-size:1.25em}
+.hrt{position:absolute;left:50%;top:51%;width:19%;margin:-10% 0 0 -9.5%;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.hrt svg{display:block;width:100%;height:auto;fill:var(--red);filter:url(#wob) drop-shadow(0 3px 3px #0004);animation:beat 2.2s ease-in-out infinite}
+.hrt::after{content:"";position:absolute;left:30%;top:36%;width:40%;height:7%;border-top:3px dotted #f3e3d3cc;border-radius:50%}
+@keyframes beat{0%,100%{transform:scale(1)}8%{transform:scale(1.1)}16%{transform:scale(1)}24%{transform:scale(1.06)}32%{transform:scale(1)}}
+.open .hrt{transform:scale(1.6)}
+.open .hrt svg{animation:none}
+.hint{margin:0;font-family:var(--hand);font-weight:700;font-size:22px;letter-spacing:.06em;color:var(--soft);text-align:center;text-transform:uppercase}
+</style>
+
+<section class="stage" id="stage">
+  <button class="env-btn" id="envBtn" type="button" aria-label="Abrir la carta">
+    <span class="mail">
+      <svg class="lines" viewBox="0 0 600 400" preserveAspectRatio="none" aria-hidden="true" filter="url(#wob)">
+        <path d="M44 64L262 197M556 52L338 197"/>
+        <path d="M44 64C40 150 46 290 50 374L552 366C556 290 560 150 556 52"/>
+      </svg>
+      <span class="t1" aria-hidden="true">Si estás leyendo esto,<br>sospecho que hoy<br>es tu día</span>
+      <span class="hrt" aria-hidden="true"><svg viewBox="0 0 100 90"><use href="#heart"/></svg></span>
+      <span class="t2" aria-hidden="true">Felices 30 Lu</span>
+    </span>
+  </button>
+  <p class="hint">Toca el corazón para abrir</p>
+</section>
+
+<style>
+.letter-wrap{width:100%;max-width:520px;margin-top:20px;display:none;flex-direction:column;align-items:center;gap:26px}
+.letter-wrap.show{display:flex;animation:rise .9s cubic-bezier(.2,.9,.3,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.card{position:relative;width:100%;background-color:var(--paper);background-image:var(--grain);padding:34px 28px 40px;box-shadow:0 24px 34px -20px #000a,0 0 0 1px #0000000d}
+.card p{margin:0;font-family:var(--script);font-size:23px;line-height:1.4;color:#2b2724}
+.card p+p{margin-top:14px}
+.card b{font-weight:400;color:#000;-webkit-text-stroke:.7px currentColor}
+.dear{font-size:50px!important;line-height:1.05!important;margin:4px 0 10px!important}
+.doodle{display:block;width:100%;max-width:380px;margin:20px auto;stroke:#1d1a17;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.hero{max-width:340px;margin:0 auto 12px}
+.scene{position:relative;width:100%;max-width:380px;margin:20px auto}
+.scene.hero{max-width:340px;margin:0 auto 12px}
+.scene .box,.scene .it{position:absolute}
+.it{display:block;overflow:visible;stroke:#1d1a17;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.box>.it,.tilt>.it{inset:0;width:100%;height:100%}
+.tilt{position:absolute;inset:0}
+.tw{transform-origin:50% 50%;animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{transform:scale(.7) rotate(0);opacity:.5}50%{transform:scale(1.2) rotate(14deg);opacity:1}}
+.pulse{transform-origin:50% 50%;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}18%{transform:scale(1.25)}36%{transform:scale(1)}54%{transform:scale(1.14)}72%{transform:scale(1)}}
+.swing{transform-origin:50% 0;animation:swing 4s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.gl{position:absolute;width:9%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);animation:glint 1.6s ease-in-out infinite}
+@keyframes glint{0%,100%{opacity:.1;transform:translate(-50%,-50%) scale(.4)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.3)}}
+.bob{transform-origin:50% 60%;animation:bob2 2.6s ease-in-out infinite}
+@keyframes bob2{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+.flame{transform-origin:50% 100%;animation:flame .5s ease-in-out infinite alternate}
+@keyframes flame{from{transform:scale(1) rotate(-5deg)}to{transform:scale(.88,1.14) rotate(5deg)}}
+.clinkL,.clinkR{transform-origin:50% 92%}
+.clinkL{animation:clinkL 3.6s ease-in-out infinite}
+.clinkR{animation:clinkR 3.6s ease-in-out infinite}
+@keyframes clinkL{0%,55%,100%{transform:rotate(0)}22%{transform:rotate(-12deg)}40%{transform:rotate(1.5deg)}}
+@keyframes clinkR{0%,55%,100%{transform:rotate(0)}22%{transform:rotate(12deg)}40%{transform:rotate(-1.5deg)}}
+.bub{position:absolute;width:5%;aspect-ratio:1;border:1.2px solid #b08a2e;border-radius:50%;animation:bubup 2.2s ease-in infinite}
+@keyframes bubup{0%{transform:translateY(4px);opacity:0}25%{opacity:1}100%{transform:translateY(-18px);opacity:0}}
+.sway{transform-origin:50% 92%;animation:sway 3s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.sig{display:flex;flex-direction:column;align-items:flex-end;margin-top:12px;padding-right:6px}
+.card .sig .with{font-size:25px;line-height:1.1}
+.card .sig .name{font-size:50px;line-height:1;color:var(--red)}
+.again{all:unset;cursor:pointer;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);text-decoration:underline;text-underline-offset:5px}
+.again:focus-visible{outline:2px solid var(--red)}
+.card .sig .name{display:flex;align-items:center;gap:8px}
+.sigheart{width:40px;height:36px;fill:#b3382d;stroke:none;margin-top:6px;transform:rotate(8deg);overflow:visible}
+.present{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:34px}
+.present [hidden]{display:none!important}
+.card .present .tip{font-family:var(--script);font-size:28px;line-height:1.1;color:var(--red);text-align:center;margin:0}
+.gift2{all:unset;cursor:pointer;display:block;width:min(100%,300px);animation:wiggle 2.6s ease-in-out infinite;transition:transform .6s,opacity .5s}
+.gift2:focus-visible{outline:3px solid var(--red);outline-offset:6px}
+@keyframes wiggle{0%,100%{transform:rotate(-1.8deg)}50%{transform:rotate(1.8deg)}}
+.gift2.opened{animation:none;transform:scale(.7) rotate(-6deg);opacity:0}
+.giftart{display:block;width:100%;height:auto;fill:none;stroke:#b3382d;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.giftart .solid{fill:#b3382d;stroke:none}
+.poster{margin:6px 0 0;width:min(100%,300px);background:#fff;padding:8px;box-shadow:0 18px 26px -14px #000b,0 0 0 1px #0000001a;transform:rotate(-1.5deg);animation:tin2 .9s cubic-bezier(.2,1.2,.4,1) both}
+.poster img{display:block;width:100%;height:auto}
+@keyframes tin2{from{opacity:0;transform:translateY(30px) scale(.85) rotate(3deg)}to{opacity:1;transform:rotate(-1.5deg)}}
+.card .toast b{color:var(--red);-webkit-text-stroke:.5px currentColor}
+.card .toast{font-size:33px;line-height:1.1;text-align:center;color:var(--red);margin-top:18px;animation:fadein 1.4s both}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.presbtns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:14px}
+.conf{position:absolute;left:50%;top:40%;width:11px;height:11px;border-radius:50%;background:var(--c);opacity:0;animation:conf 1.5s ease-out forwards;pointer-events:none}
+@keyframes conf{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(var(--x),var(--y))}}
+@media (max-width:420px){.card{padding:28px 20px 34px}.card p{font-size:22px}.dear{font-size:46px!important}}
+</style>
+
+<section class="letter-wrap" id="letter" aria-live="polite">
+  <article class="card">
+
+    <div class="scene hero" style="aspect-ratio:340/270" aria-hidden="true">
+      <svg class="it" style="left:0;top:0;width:100%;height:100%" viewBox="0 0 340 270"><g filter="url(#crayon)"><text x="170" y="168" text-anchor="middle" font-family="'Bowlby One','Arial Black',sans-serif" font-size="200" fill="#b3382d" stroke="none">30</text></g></svg>
+      <svg class="it " style="left:25.000%;top:36.296%;width:50.588%;height:63.704%;" viewBox="0 0 172 172"><g filter="url(#hand)"><use href="#cake" width="172" height="172"/></g></svg>
+      <svg class="it flame" style="left:46.618%;top:44.815%;width:2.059%;height:5.185%;animation-delay:0s;stroke:#d9731a;stroke-width:1.6" viewBox="0 0 8 16"><path d="M4 15C0 10 4 4 4 0C8 6 8 11 4 15Z" fill="#f6a623"/></svg><svg class="it flame" style="left:52.059%;top:45.556%;width:2.059%;height:5.185%;animation-delay:-0.3s;stroke:#d9731a;stroke-width:1.6" viewBox="0 0 8 16"><path d="M4 15C0 10 4 4 4 0C8 6 8 11 4 15Z" fill="#f6a623"/></svg>
+      <svg class="it tw" style="left:4.118%;top:17.037%;width:8.824%;height:11.111%;animation-delay:1.87s" viewBox="0 0 30 30"><g filter="url(#hand)"><use href="#sparkle" width="30" height="30"/></g></svg><svg class="it tw" style="left:87.059%;top:11.111%;width:10.588%;height:13.333%;animation-delay:1.34s" viewBox="0 0 36 36"><g filter="url(#hand)"><use href="#sparkle" width="36" height="36"/></g></svg><svg class="it tw" style="left:85.882%;top:74.074%;width:8.235%;height:10.370%;animation-delay:0.81s" viewBox="0 0 28 28"><g filter="url(#hand)"><use href="#sparkle" width="28" height="28"/></g></svg><svg class="it tw" style="left:10.588%;top:72.593%;width:7.059%;height:8.889%;animation-delay:0.28s" viewBox="0 0 24 24"><g filter="url(#hand)"><use href="#sparkle" width="24" height="24"/></g></svg>
+    </div>
+
+    <p class="dear">Amiga mía,</p>
+    <p>Llevo varios días pensando en cómo podía hacer que me sintieras un poquito más cerca en un día tan especial, especialmente este año, que estrenamos nueva década y nos toca celebrarlo a unos cuantos kilómetros de distancia.</p>
+    <p>Porque si algo demuestra nuestra amistad es que no entiende de distancias. <b>Que estar presentes, cuidarnos y formar parte de la vida de la otra no depende de dónde estemos.</b></p>
+
+    <div class="scene" style="aspect-ratio:340/150" aria-hidden="true">
+      <div class="box swing" style="left:10.000%;top:5.333%;width:29.412%;height:86.667%"><svg class="it " style="left:0.000%;top:0.000%;width:29.412%;height:86.667%;left:0;top:0;width:100%;height:100%" viewBox="0 0 100 130"><g filter="url(#hand)"><use href="#discoball" width="100" height="130"/></g></svg><i class="gl" style="left:30%;top:32.31%;background:#f3d27a;animation-delay:-0.00s"></i><i class="gl" style="left:64%;top:38.46%;background:#f4a6c0;animation-delay:-0.37s"></i><i class="gl" style="left:36%;top:67.69%;background:#a9c3dc;animation-delay:-0.74s"></i><i class="gl" style="left:70%;top:63.08%;background:#ffffff;animation-delay:-1.11s"></i><i class="gl" style="left:52%;top:49.23%;background:#f3d27a;animation-delay:-1.48s"></i><i class="gl" style="left:22%;top:53.85%;background:#f4a6c0;animation-delay:-1.85s"></i></div>
+      <svg class="it tw" style="left:42.941%;top:14.667%;width:9.412%;height:21.333%;animation-delay:2.15s" viewBox="0 0 32 32"><g filter="url(#hand)"><use href="#sparkle" width="32" height="32"/></g></svg><svg class="it tw" style="left:45.294%;top:72.000%;width:6.471%;height:14.667%;animation-delay:1.62s" viewBox="0 0 22 22"><g filter="url(#hand)"><use href="#sparkle" width="22" height="22"/></g></svg>
+      <div class="box bob" style="left:60.000%;top:30.667%;width:31.765%;height:56.000%"><svg class="it " style="left:0.000%;top:0.000%;width:31.765%;height:56.000%;left:0;top:0;width:100%;height:100%" viewBox="0 0 108 84"><g filter="url(#hand)"><use href="#slice" width="108" height="84"/></g></svg></div>
+      <svg class="it tw" style="left:90.000%;top:6.667%;width:7.059%;height:16.000%;animation-delay:1.09s" viewBox="0 0 24 24"><g filter="url(#hand)"><use href="#sparkle" width="24" height="24"/></g></svg><svg class="it pulse" style="left:51.765%;top:42.667%;width:5.882%;height:13.333%;animation-delay:0.32s" viewBox="0 0 20 20"><g filter="url(#hand)"><use href="#lheart" width="20" height="20"/></g></svg>
+    </div>
+
+    <p>Estos días también invitan a parar y mirar atrás, y qué pasada pensar en todo lo que hemos vivido.</p>
+    <p>Gracias Consell de Cent 232, por cruzar nuestros caminos. Compartir piso juntas, primero con Lau y terminar la etapa con Marc. Sin duda ha sido una de las experiencias más bonitas de mi vida. Y todo lo que hemos vivido; las charlas infinitas a cualquier hora del día (y de la noche!), los viajes con las niñas y con el team completo, las cenas, las fiestas, y también esos momentos de no hacer absolutamente nada y simplemente estar, tan bien como sabemos.</p>
+
+    <div class="scene" style="aspect-ratio:340/150" aria-hidden="true">
+      <div class="box clinkL" style="left:4.118%;top:26.667%;width:17.647%;height:66.667%"><div class="tilt" style="transform:rotate(25deg);transform-origin:50% 92%"><svg class="it " style="left:0.000%;top:0.000%;width:17.647%;height:66.667%;left:0;top:0;width:100%;height:100%" viewBox="0 0 60 100"><g filter="url(#hand)"><use href="#coupe" width="60" height="100"/></g></svg><i class="bub" style="left:33.3%;top:36%;animation-delay:-0.00s"></i><i class="bub" style="left:48.3%;top:39%;animation-delay:-0.55s"></i><i class="bub" style="left:63.3%;top:35%;animation-delay:-1.10s"></i><i class="bub" style="left:43.3%;top:33%;animation-delay:-1.65s"></i></div></div><div class="box clinkR" style="left:37.059%;top:26.667%;width:17.647%;height:66.667%"><div class="tilt" style="transform:rotate(-25deg);transform-origin:50% 92%"><svg class="it " style="left:0.000%;top:0.000%;width:17.647%;height:66.667%;left:0;top:0;width:100%;height:100%" viewBox="0 0 60 100"><g filter="url(#hand)"><use href="#coupe" width="60" height="100"/></g></svg><i class="bub" style="left:33.3%;top:36%;animation-delay:-0.00s"></i><i class="bub" style="left:48.3%;top:39%;animation-delay:-0.55s"></i><i class="bub" style="left:63.3%;top:35%;animation-delay:-1.10s"></i><i class="bub" style="left:43.3%;top:33%;animation-delay:-1.65s"></i></div></div>
+      <svg class="it tw" style="left:24.706%;top:1.333%;width:10.000%;height:22.667%;animation-delay:0.03s" viewBox="0 0 34 34"><g filter="url(#hand)"><use href="#sparkle" width="34" height="34"/></g></svg><svg class="it tw" style="left:16.471%;top:10.667%;width:5.882%;height:13.333%;animation-delay:1.90s" viewBox="0 0 20 20"><g filter="url(#hand)"><use href="#sparkle" width="20" height="20"/></g></svg><svg class="it tw" style="left:36.471%;top:9.333%;width:6.471%;height:14.667%;animation-delay:1.37s" viewBox="0 0 22 22"><g filter="url(#hand)"><use href="#sparkle" width="22" height="22"/></g></svg>
+      <div class="box sway" style="left:66.471%;top:6.667%;width:28.235%;height:80.000%"><div class="tilt" style="transform:rotate(10deg);transform-origin:50% 92%"><svg class="it " style="left:0.000%;top:0.000%;width:28.235%;height:80.000%;left:0;top:0;width:100%;height:100%" viewBox="0 0 96 120"><g filter="url(#hand)"><use href="#hat" width="96" height="120"/></g></svg></div></div>
+      <svg class="it tw" style="left:92.941%;top:64.000%;width:6.471%;height:14.667%;animation-delay:0.84s" viewBox="0 0 22 22"><g filter="url(#hand)"><use href="#sparkle" width="22" height="22"/></g></svg><svg class="it pulse" style="left:55.882%;top:66.667%;width:5.882%;height:13.333%;animation-delay:0.07s" viewBox="0 0 20 20"><g filter="url(#hand)"><use href="#lheart" width="20" height="20"/></g></svg>
+    </div>
+
+    <p>Gracias por estar siempre, por hacerme sentir que puedo contar contigo para todo y por ser una de esas personas que sabes que van a estar en tu vida pase lo que pase. Estoy segura que esta nueva década te va a traer todo lo bueno, y no puedo esperar a vivirlo todo contigo!</p>
+
+    <p><b>Felices 30 amiga, te quiero mucho mucho!</b></p>
+    <div class="sig">
+      <p class="with">Con mucho amor,</p>
+      <p class="name">Berta <svg class="sigheart" viewBox="0 0 100 90" aria-hidden="true"><g filter="url(#hand)"><use href="#heart"/></g><path d="M24 28C20 34 20 40 24 46" stroke="#f5f1e7" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg></p>
+    </div>
+
+    <div class="present" id="present">
+      <p>Y como de celebrar se trata, y además tenemos algo pendiente, aquí tienes <b>uno de los regalos de tus 30</b>:</p>
+      <p class="tip" id="giftTip">Toca para abrir</p>
+      <button class="gift2" id="gift2" type="button" aria-label="Abrir el regalo">
+        <svg class="giftart" viewBox="0 0 400 330" aria-hidden="true">
+          <g filter="url(#hand)">
+            <path d="M52 268C22 276 26 304 78 306C150 318 282 318 344 300C386 292 396 268 372 252C360 246 346 246 336 250"/>
+            <path d="M80 124L292 130L294 276L82 270Z"/>
+            <path d="M292 130L352 104L354 250L294 276"/>
+            <path d="M80 124L148 92L352 104"/>
+            <path d="M176 126C172 170 170 230 176 270M192 127C188 170 186 232 190 272"/>
+            <path d="M178 124L238 98M194 126L254 102"/>
+            <path d="M232 98C204 62 176 70 198 96C210 108 226 104 234 98"/>
+            <path d="M236 96C264 56 296 70 270 98C258 108 242 104 236 96"/>
+            <path d="M238 94C222 56 246 44 252 88"/>
+            <path d="M178 270C168 284 186 288 192 274"/>
+            <ellipse cx="124" cy="176" rx="6" ry="7"/><ellipse cx="226" cy="188" rx="5" ry="6"/><ellipse cx="136" cy="238" rx="7" ry="7"/><ellipse cx="260" cy="168" rx="6" ry="5"/><ellipse cx="258" cy="226" rx="5" ry="6"/>
+            <ellipse cx="318" cy="170" rx="4" ry="6"/><ellipse cx="324" cy="214" rx="4" ry="5"/>
+            <ellipse class="solid" cx="212" cy="156" rx="7" ry="9"/><ellipse class="solid" cx="110" cy="214" rx="6" ry="8"/><ellipse class="solid" cx="270" cy="242" rx="6" ry="7"/><ellipse class="solid" cx="306" cy="146" rx="4" ry="5"/>
+            <ellipse cx="108" cy="122" rx="6" ry="4"/><ellipse cx="290" cy="116" rx="6" ry="4"/><ellipse class="solid" cx="170" cy="108" rx="5" ry="3"/>
+          </g>
+        </svg>
+      </button>
+      <figure class="poster" id="poster" hidden><img src="img/gift.jpg" alt="Cartel del concierto de anotr en Madrid, 29.05.27"></figure>
+      <p class="toast" id="toast" hidden><b>Que la vida nos pille celebrando!</b></p>
+      <audio id="song" src="audio/cancion.mp3" preload="auto"></audio>
+      <div class="presbtns" id="presBtns" hidden>
+        <button class="again" id="songToggle" type="button">Pausar canción</button>
+        <button class="again" id="giftReset" type="button">Volver a cerrar el regalo</button>
+      </div>
+      <div id="confwrap" aria-hidden="true"></div>
+    </div>
+  </article>
+  <button class="again" id="again" type="button">Volver a cerrar el sobre</button>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var stage=document.getElementById('stage'),btn=document.getElementById('envBtn'),letter=document.getElementById('letter'),
+      again=document.getElementById('again'),busy=false;
+  function openEnv(){
+    if(busy)return;busy=true;
+    btn.classList.add('open');
+    setTimeout(function(){stage.classList.add('gone')},900);
+    setTimeout(function(){stage.hidden=true;letter.classList.add('show');window.scrollTo(0,0)},1400);
+  }
+  function closeEnv(){
+    resetGift();
+    letter.classList.remove('show');
+    stage.hidden=false;
+    void stage.offsetWidth;
+    stage.classList.remove('gone');btn.classList.remove('open');busy=false;window.scrollTo(0,0);
+  }
+  var g2=document.getElementById('gift2'),gtip=document.getElementById('giftTip'),poster=document.getElementById('poster'),
+      toast=document.getElementById('toast'),cw=document.getElementById('confwrap'),present=document.getElementById('present');
+  var gres=document.getElementById('presBtns'),song=document.getElementById('song'),tog=document.getElementById('songToggle');
+  function stopSong(){try{song.pause();song.currentTime=0}catch(e){}tog.textContent='Pausar canción'}
+  tog.addEventListener('click',function(){
+    if(song.paused){var pr=song.play();if(pr&&pr.catch)pr.catch(function(){});tog.textContent='Pausar canción'}
+    else{song.pause();tog.textContent='Reproducir canción'}
+  });
+  song.addEventListener('ended',function(){tog.textContent='Reproducir canción'});
+  function resetGift(){
+    stopSong();poster.hidden=true;toast.hidden=true;gres.hidden=true;cw.innerHTML='';
+    g2.classList.remove('opened');g2.hidden=false;gtip.hidden=false;
+  }
+  document.getElementById('giftReset').addEventListener('click',resetGift);
+  g2.addEventListener('click',function(){
+    if(g2.classList.contains('opened'))return;
+    g2.classList.add('opened');
+    try{var pr=song.play();if(pr&&pr.catch)pr.catch(function(){tog.textContent='Reproducir canción'})}catch(e){}
+    var fc=['#b3382d','#8e1b1f','#d9a7a7','#e9e1cf','#1d1a17'];
+    for(var q=0;q<20;q++){
+      var d=document.createElement('span'),a=Math.random()*Math.PI*2,r=70+Math.random()*100;
+      d.className='conf';d.style.setProperty('--c',fc[q%5]);
+      d.style.setProperty('--x',Math.round(Math.cos(a)*r*1.4)+'px');
+      d.style.setProperty('--y',Math.round(Math.sin(a)*r-20)+'px');
+      cw.appendChild(d);
+    }
+    setTimeout(function(){g2.hidden=true;gtip.hidden=true;poster.hidden=false},650);
+    setTimeout(function(){toast.hidden=false;gres.hidden=false},1700);
+    setTimeout(function(){cw.innerHTML=''},2400);
+  });
+  btn.addEventListener('click',openEnv);
+  again.addEventListener('click',closeEnv);
+})();
+</script>
+</body>
+</html>
